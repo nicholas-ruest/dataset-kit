@@ -1,0 +1,28 @@
+[package]
+name = "sample-race"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Reproducible weighted sampling without replacement"
+license = "MIT"
+repository = "https://github.com/nicholas-ruest/sample-race"
+readme = "README.md"
+keywords = ["sampling", "weighted", "reproducible", "jsonl", "cli"]
+categories = ["command-line-utilities", "algorithms"]
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+getrandom = "0.3"
+hex = "0.4"
+rand = "0.9"
+rand_chacha = "0.9"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "2"
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+tempfile = "3"
+

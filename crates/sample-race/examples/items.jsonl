@@ -1,0 +1,4 @@
+{"id":"control","weight":1,"payload":{"cohort":"baseline","owner":"qa"}}
+{"id":"candidate-a","weight":4,"payload":{"cohort":"treatment","owner":"platform"}}
+{"id":"candidate-b","weight":2,"payload":{"cohort":"treatment","owner":"runtime"}}
+{"id":"holdout","weight":1,"payload":{"cohort":"holdout","owner":"research"}}

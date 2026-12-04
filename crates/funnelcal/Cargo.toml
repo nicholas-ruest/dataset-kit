@@ -1,0 +1,24 @@
+[package]
+name = "funnelcal"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Audit confidence calibration across selection boundaries"
+license = "MIT"
+repository = "https://github.com/nicholas-ruest/funnelcal"
+readme = "README.md"
+keywords = ["calibration", "audit", "cli", "mlops", "governance"]
+categories = ["command-line-utilities", "science"]
+
+[dependencies]
+clap = { version = "4.5.53", features = ["derive"] }
+csv = "1.4.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+thiserror = "2.0.17"
+
+[dev-dependencies]
+tempfile = "3.23.0"
+
+[lints.rust]
+unsafe_code = "forbid"
