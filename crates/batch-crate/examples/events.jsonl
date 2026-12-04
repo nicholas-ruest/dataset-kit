@@ -1,0 +1,4 @@
+{"tenant":{"id":"north"},"event":"signup","value":1}
+{"tenant":{"id":"south"},"event":"purchase","value":42}
+{"tenant":{"id":"north"},"event":"upgrade","value":7}
+{"tenant":{"id":"north"},"event":"logout","value":1}

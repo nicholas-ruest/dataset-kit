@@ -1,0 +1,51 @@
+[
+  {
+    "name": "shard-sieve",
+    "repository": "https://github.com/nicholas-ruest/shard-sieve",
+    "revision": "4752678c80b0f77767b1687d91931a905cc0a8b9",
+    "license": "MIT",
+    "changes": "CLI moved into public cli module; original binary delegates to it. Domain library unchanged apart from module declaration. Release profile moved to workspace root."
+  },
+  {
+    "name": "batch-crate",
+    "repository": "https://github.com/nicholas-ruest/batch-crate",
+    "revision": "ff36748ac0674e0dded4805a39db18ea6dfa9f04",
+    "license": "MIT",
+    "changes": "CLI moved into public cli module; original binary delegates to it. Domain library unchanged apart from module declaration. Release profile moved to workspace root."
+  },
+  {
+    "name": "holdout-safe",
+    "repository": "https://github.com/nicholas-ruest/holdout-safe",
+    "revision": "9b474dc33b3064d22aa58701d411f2c947612896",
+    "license": "MIT",
+    "changes": "CLI moved into public cli module; original binary delegates to it. Domain library unchanged apart from module declaration. Release profile moved to workspace root."
+  },
+  {
+    "name": "sample-race",
+    "repository": "https://github.com/nicholas-ruest/sample-race",
+    "revision": "356d414a8e3b942da5b4b7551b99abcb38c19632",
+    "license": "MIT",
+    "changes": "CLI moved into public cli module; original binary delegates to it. Domain library unchanged apart from module declaration. Release profile moved to workspace root. Standalone test binary lookup modernized without changing assertions."
+  },
+  {
+    "name": "chain-lens",
+    "repository": "https://github.com/nicholas-ruest/chain-lens",
+    "revision": "e05bda219cb3049d8440ea79e75aafa661d3da0c",
+    "license": "MIT",
+    "changes": "CLI moved into public cli module; original binary delegates to it. Domain library unchanged apart from module declaration. Release profile moved to workspace root."
+  },
+  {
+    "name": "prereg-gate",
+    "repository": "https://github.com/nicholas-ruest/prereg-gate",
+    "revision": "d1a24484666697106439302f4a35aceb0e9ddc6c",
+    "license": "MIT",
+    "changes": "CLI moved into public cli module; original binary delegates to it. Domain library unchanged apart from module declaration. Release profile moved to workspace root. Standalone test binary lookup modernized without changing assertions."
+  },
+  {
+    "name": "funnelcal",
+    "repository": "https://github.com/nicholas-ruest/funnelcal",
+    "revision": "c4a7cd6bd4d705bef2d517da9e854828b0b380df",
+    "license": "MIT",
+    "changes": "CLI moved into public cli module; original binary delegates to it. Domain library unchanged apart from module declaration. Release profile moved to workspace root."
+  }
+]
