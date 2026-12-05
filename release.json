@@ -1,0 +1,33 @@
+{
+  "kit": "dataset-kit",
+  "components": [
+    {
+      "name": "shard-sieve",
+      "version": "0.1.0"
+    },
+    {
+      "name": "batch-crate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "holdout-safe",
+      "version": "0.1.0"
+    },
+    {
+      "name": "sample-race",
+      "version": "0.1.0"
+    },
+    {
+      "name": "chain-lens",
+      "version": "0.1.0"
+    },
+    {
+      "name": "prereg-gate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "funnelcal",
+      "version": "0.1.0"
+    }
+  ]
+}

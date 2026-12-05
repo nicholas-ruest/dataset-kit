@@ -7,19 +7,24 @@ description = "Seven Rust tools for dataset preparation and evaluation in one ex
 license = "MIT"
 repository = "https://github.com/nicholas-ruest/dataset-kit"
 
+readme = "README.md"
+keywords = ["cli", "toolkit", "rust"]
+categories = ["command-line-utilities"]
+exclude = ["npm/**", "dist/**", "target/**", ".github/**"]
+
 [workspace]
 resolver = "3"
 members = ["crates/*"]
 
 [dependencies]
 clap = "4.5"
-shard-sieve = { path = "crates/shard-sieve" }
-batch-crate = { path = "crates/batch-crate" }
-holdout-safe = { path = "crates/holdout-safe" }
-sample-race = { path = "crates/sample-race" }
-chain-lens = { path = "crates/chain-lens" }
-prereg-gate = { path = "crates/prereg-gate" }
-funnelcal = { path = "crates/funnelcal" }
+shard-sieve = { path = "crates/shard-sieve", version = "=0.1.0" }
+batch-crate = { path = "crates/batch-crate", version = "=0.1.0" }
+holdout-safe = { path = "crates/holdout-safe", version = "=0.1.0" }
+sample-race = { path = "crates/sample-race", version = "=0.1.0" }
+chain-lens = { path = "crates/chain-lens", version = "=0.1.0" }
+prereg-gate = { path = "crates/prereg-gate", version = "=0.1.0" }
+funnelcal = { path = "crates/funnelcal", version = "=0.1.0" }
 
 [dev-dependencies]
 assert_cmd = "2"

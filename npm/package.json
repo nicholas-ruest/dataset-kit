@@ -1,0 +1,38 @@
+{
+  "name": "@nicholas-ruest/dataset-kit",
+  "version": "0.1.0",
+  "description": "Seven Rust tools for dataset preparation and evaluation in one executable",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nicholas-ruest/dataset-kit.git",
+    "directory": "npm"
+  },
+  "homepage": "https://github.com/nicholas-ruest/dataset-kit#readme",
+  "bugs": {
+    "url": "https://github.com/nicholas-ruest/dataset-kit/issues"
+  },
+  "bin": {
+    "dataset-kit": "bin/cli.cjs"
+  },
+  "files": [
+    "bin/",
+    "platforms.json",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "optionalDependencies": {
+    "@nicholas-ruest/dataset-kit-linux-x64": "0.1.0",
+    "@nicholas-ruest/dataset-kit-linux-arm64": "0.1.0",
+    "@nicholas-ruest/dataset-kit-darwin-x64": "0.1.0",
+    "@nicholas-ruest/dataset-kit-darwin-arm64": "0.1.0",
+    "@nicholas-ruest/dataset-kit-win32-x64": "0.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
